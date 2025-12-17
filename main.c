@@ -73,7 +73,7 @@ int main(void) {
 
         printf("\nPeso totale della slitta: %d kg con %d giocattoli\n",
                peso_totale, count);
-        
+
         wait(NULL);
         wait(NULL);
     return 0;
